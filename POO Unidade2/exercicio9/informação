@@ -1,0 +1,8 @@
+9. Aplicação de Juros em Contas Bancárias
+
+Retorne à sua implementação da classe ContaBancaria no exercício 3. 
+Agora, adicione um método aplicarJuros, que deverá ter implementações 
+diferentes nas subclasses ContaCorrente e ContaPoupanca. Por exemplo, 
+aplique uma taxa de juros de 15% para contas correntes e de 6,5% para 
+contas poupança, 
+permitindo que o banco gerencie os juros de maneira específica.

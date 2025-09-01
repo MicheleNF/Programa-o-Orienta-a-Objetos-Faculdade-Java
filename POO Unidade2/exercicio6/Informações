@@ -1,0 +1,9 @@
+6. Polimorfismo na Calculadora
+
+Para este exercício, desenvolva uma classe 
+Calculadora que execute operações básicas de 
+matemática, como soma, subtração, multiplicação 
+e divisão. Para aplicar polimorfismo por sobrecarga, 
+faça com que os métodos aceitem diferentes tipos de 
+parâmetros, como números inteiros e decimais, 
+para que o usuário tenha maior flexibilidade no uso da calculadora.

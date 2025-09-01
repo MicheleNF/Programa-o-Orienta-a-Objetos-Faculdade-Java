@@ -1,0 +1,8 @@
+1. Veículo e Herança
+
+Imagine que você foi contratado(a) por uma empresa automobilística 
+para desenvolver um sistema que organize informações de veículos. 
+Comece criando uma classe Veículo com atributos básicos, como modelo 
+e ano. Em seguida, crie duas subclasses, Carro e Moto, adicionando ao 
+menos dois atributos específicos e um método adicional para cada um. Assim, seu 
+sistema representará melhor as diferenças entre cada tipo de veículo.

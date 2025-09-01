@@ -1,0 +1,9 @@
+ 2. Hierarquia de Animais
+
+Você está ajudando uma equipe de biólogos a organizar um 
+catálogo de animais! Comece com uma classe base chamada Animal, 
+definindo os atributos básicos para representar qualquer animal. 
+Em seguida, desenvolva subclasses específicas como Mamífero, Ave e 
+Peixe, adicionando características que melhor descrevam cada tipo. 
+Sua missão é criar uma estrutura hierárquica que 
+facilite a identificação e classificação dos animais.

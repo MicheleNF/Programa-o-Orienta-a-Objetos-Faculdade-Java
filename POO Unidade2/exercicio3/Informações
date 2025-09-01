@@ -1,0 +1,8 @@
+3. Conta Bancária
+
+Um banco deseja modernizar seu sistema de contas bancárias, 
+e para isso, você deve implementar uma classe ContaBancaria com 
+atributos como saldo e número da conta. Crie duas subclasses, 
+ContaCorrente e ContaPoupanca, cada uma herdando de ContaBancaria. 
+Diferencie as classes com características e métodos específicos para  
+cada tipo de conta.

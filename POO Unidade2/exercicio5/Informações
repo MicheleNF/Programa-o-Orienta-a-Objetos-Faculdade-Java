@@ -1,0 +1,8 @@
+5. Sons dos Animais
+No exercício 2, você desenvolveu uma hierarquia 
+de classes para animais. Agora, adicione um método 
+emitirSom à classe base Animal, e sobrescreva-o nas 
+subclasses para que cada animal emita um som específico. 
+Esse método permitirá identificar os animais apenas pelos 
+sons que produzem, enriquecendo seu sistema de classificação.
+
